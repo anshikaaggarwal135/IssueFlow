@@ -1,0 +1,1 @@
+Backend setup is documented in the repository root README.md. Start with `uvicorn app.main:app --reload` from this directory.

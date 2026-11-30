@@ -1,0 +1,3 @@
+-- Reference schema. FastAPI creates these tables automatically using SQLAlchemy.
+-- For Supabase, configure DATABASE_URL in backend/.env and run the API once.
+-- Tables: users, projects, project_members, issues, comments, attachments.

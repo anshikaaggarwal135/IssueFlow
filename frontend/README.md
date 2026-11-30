@@ -1,0 +1,1 @@
+Frontend setup is documented in the repository root README.md. Run `npm install` then `npm run dev` from this directory.
