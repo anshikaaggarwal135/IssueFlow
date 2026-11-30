@@ -24,7 +24,17 @@ app = FastAPI(
     version="2.0.0",
     description="Issue tracking, project analytics, activity history, notifications and Kanban API",
 )
-origins = [x.strip() for x in settings.CORS_ORIGINS.split(",") if x.strip()]
+origins = [
+    x.strip()
+    for x in settings.CORS_ORIGINS.split(",")
+    if x.strip()
+]
+
+# Allow the deployed Vercel frontend
+vercel_origin = "https://issue-flow-fawn.vercel.app"
+
+if vercel_origin not in origins:
+    origins.append(vercel_origin)
 app.add_middleware(
     CORSMiddleware,
     allow_origins=origins,
